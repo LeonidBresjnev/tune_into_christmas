@@ -28,7 +28,7 @@ describe('Icecast stations', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Play' }))
     await waitFor(() => expect(play).toHaveBeenCalled())
     expect(document.querySelector('audio')).toHaveAttribute('src', stations[0].streamUrl)
-    expect(screen.getByText('Live · streaming now')).toBeInTheDocument()
+    expect(screen.getByText('Live · audio effects unavailable')).toBeInTheDocument()
     play.mockRestore()
   })
 
